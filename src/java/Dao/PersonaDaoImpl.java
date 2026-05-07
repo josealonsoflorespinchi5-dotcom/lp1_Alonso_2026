@@ -7,6 +7,7 @@ package Dao;
 import Interface.IPersona;
 import Model.Persona;
 import Model.Usuario;
+import com.mysql.cj.jdbc.PreparedStatementWrapper;
 import java.util.List;
 
 /**
@@ -22,7 +23,9 @@ public class PersonaDaoImpl implements IPersona{
 
     @Override
     public int insertar(Persona p, Usuario u) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        
+        PreparedStatement st;
+        
     }
 
     @Override
